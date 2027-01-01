@@ -50,11 +50,10 @@ model used for persona rendering.
 
 ## Status
 
-**Specification [Designed].** Architecture documented (SAG · CCCS L2, OMP · CCCS L5); implementation is in progress and **[Aspirational]**. Reference R-Score implementation is public in `emotional-ai-architecture` (14/14 tests passing).
+**Specification [Designed].** Architecture documented (SAG · CCCS L2, OMP · CCCS L5); implementation is in progress and **[Aspirational]**. The R-Score reference implementation is in a private repository.
 
 ## Related
 
-- [emotional-ai-architecture](https://github.com/aadi-architect/emotional-ai-architecture) — EFL, TEL, SRE
 - [decision-simulation-framework](https://github.com/aadi-architect/decision-simulation-framework) — SIM Core
 
 ## Contact
